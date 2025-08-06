@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Siberalp Haberler</title>
+  <style>
+    :root {
+      --primary-red: #e63946;
+      --accent-red: #d62828;
+      --dark-gray: #343a40;
+      --light-gray: #f8f9fa;
+      --white: #ffffff;
+      --radius: 12px;
+      --transition: 0.3s;
+      --font-sans: 'Segoe UI', sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--light-gray);
+      color: var(--dark-gray);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary-red);
+      color: var(--white);
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+    nav {
+      background: var(--white);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    nav .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--primary-red);
+    }
+    nav .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+    nav .nav-links a {
+      text-decoration: none;
+      color: var(--dark-gray);
+      font-weight: 500;
+      transition: color var(--transition);
+    }
+    nav .nav-links a:hover {
+      color: var(--primary-red);
+    }
+    main {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+    .card-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 20px;
+    }
+    .card-content h2 {
+      font-size: 1.4rem;
+      color: var(--dark-gray);
+      margin-bottom: 10px;
+    }
+    .card-content p {
+      font-size: 1rem;
+      color: var(--dark-gray);
+      margin-bottom: 15px;
+    }
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px 20px;
+      font-size: 0.9rem;
+      color: var(--dark-gray);
+    }
+    .card-footer time {
+      font-style: italic;
+      color: var(--accent-red);
+    }
+    footer {
+      background: var(--dark-gray);
+      color: var(--light-gray);
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      .card-content h2 { font-size: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Siberalp Haber Merkezi</h1>
+    <p style="margin-top:10px; color: var(--light-gray); font-size:1rem;">Siber güvenlik dünyasından haberler</p>
+  </header>
+  <nav>
+    <div class="logo">Siberalp</div>
+    <div class="nav-links">
+      <a href="#">Anasayfa</a>
+      <a href="#">Haberler</a>
+    <//div>
+  </nav>
+  <main>
+    <section class="news-grid">
+      <article class="card">
+        <div class="card-content">
+          <h2>Anonim Saldırıları Artıyor</h2>
+          <p>Anonymous hareketi son günlerde finans kurumlarına yönelik büyük ölçekli siber saldırılar düzenledi. Uzmanlar, güvenlik önlemlerinin artırılmasını öneriyor.</p>
+        </div>
+        <div class="card-footer">
+          <span>Yazar: Anonim</span>
+          <time datetime="2025-08-06">06 Ağustos 2025</time>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-content">
+          <h2>CVE-2025-9999 Zafiyeti Yayınlandı</h2>
+          <p>Kritik seviyede bir zafiyet, pek çok sunucuyu etkiliyor. Üretici firmalar acil güncelleme paketi yayınladı.</p>
+        </div>
+        <div class="card-footer">
+          <span>Yazar: Anonim</span>
+          <time datetime="2025-08-06">06 Ağustos 2025</time>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-content">
+          <h2>Sunucu Altyapımız Yenilendi</h2>
+          <p>Global sunucu ağımız %40 daha fazla performans sunacak şekilde optimize edildi. Yeni güvenlik altyapısı devreye alındı.</p>
+        </div>
+        <div class="card-footer">
+          <span>Yazar: Anonim</span>
+          <time datetime="2025-08-06">06 Ağustos 2025</time>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-content">
+          <h2>Siberalp 3.0 Yayında</h2>
+          <p>Siberalp v3.0 güncellemesi ile yeni modüller, gelişmiş loglama ve kullanıcı dostu arayüz sunuluyor.</p>
+        </div>
+        <div class="card-footer">
+          <span>Yazar: Troll</span>
+          <time datetime="2025-08-06">06 Ağustos 2025</time>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer>
+    &copy; 2025 Siberalp. Tüm hakları saklıdır.
+  </footer>
+</body>
+</html>
